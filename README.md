@@ -25,4 +25,4 @@
 To get started with Terminal-AI-Code-Assistant, download the latest version for your operating system from the releases page.
 
 [📥 Download from Releases](../../releases)
-    
+     
